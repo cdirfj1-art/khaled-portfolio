@@ -320,3 +320,223 @@ section[id]{
         width: 100%;
     }
 }
+
+
+
+/* =================================
+   TECH STAR GLOBAL EXPERIENCE
+================================= */
+
+.techstar-experience {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto 50px;
+    padding: 35px;
+    background: #0a192f;
+    border: 1px solid rgba(100,181,246,0.2);
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+.techstar-photo {
+    flex: 1;
+    min-width: 0;
+}
+
+.techstar-photo img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 3px solid #2563eb;
+    border-radius: 16px;
+}
+
+.techstar-photo p {
+    color: #cbd5e1;
+    font-size: 13px;
+    text-align: center;
+    line-height: 1.7;
+    margin-top: 15px;
+}
+
+.techstar-details {
+    flex: 1.3;
+    min-width: 0;
+    text-align: left;
+}
+
+.techstar-label {
+    display: inline-block;
+    color: #64b5f6;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.techstar-details h3 {
+    font-size: 28px;
+    color: #64b5f6;
+    line-height: 1.4;
+    margin-bottom: 12px;
+}
+
+.techstar-details h4 {
+    font-size: 18px;
+    color: #ffffff;
+    margin: 18px 0 10px;
+}
+
+.techstar-details p {
+    color: #cbd5e1;
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 12px;
+}
+
+.techstar-info i {
+    color: #64b5f6;
+    margin-right: 8px;
+}
+
+.techstar-tasks {
+    padding-left: 20px;
+    margin: 15px 0;
+    list-style: disc;
+}
+
+.techstar-tasks li {
+    color: #e5e7eb;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 8px;
+}
+
+.techstar-skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 15px 0 25px;
+}
+
+.techstar-skills span {
+    background: #112240;
+    border: 1px solid rgba(100,181,246,0.2);
+    color: #64b5f6;
+    padding: 8px 12px;
+    border-radius: 6px;
+    font-size: 12px;
+}
+
+.techstar-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background: #2563eb;
+    color: #ffffff;
+    padding: 14px 22px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    text-align: center;
+    transition: 0.3s ease;
+}
+
+.techstar-btn:hover {
+    background: #1d4ed8;
+    transform: translateY(-3px);
+}
+
+
+/* =================================
+   IPAD & TABLET RESPONSIVE
+================================= */
+
+@media (max-width: 1024px) {
+
+    .techstar-experience {
+        flex-direction: column;
+        padding: 30px;
+        gap: 30px;
+    }
+
+    .techstar-photo {
+        width: 100%;
+        max-width: 420px;
+    }
+
+    .techstar-details {
+        width: 100%;
+    }
+
+    .techstar-details h3 {
+        font-size: 25px;
+    }
+}
+
+
+/* =================================
+   MOBILE RESPONSIVE
+================================= */
+
+@media (max-width: 768px) {
+
+    .techstar-experience {
+        flex-direction: column;
+        width: 100%;
+        padding: 20px;
+        gap: 25px;
+        margin-bottom: 35px;
+        border-radius: 14px;
+    }
+
+    .techstar-photo,
+    .techstar-details {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .techstar-photo img {
+        width: 100%;
+        height: auto;
+        border-radius: 12px;
+    }
+
+    .techstar-details h3 {
+        font-size: 22px;
+        overflow-wrap: anywhere;
+    }
+
+    .techstar-details h4 {
+        font-size: 16px;
+    }
+
+    .techstar-details p {
+        font-size: 14px;
+    }
+
+    .techstar-label {
+        font-size: 11px;
+        letter-spacing: 1px;
+    }
+
+    .techstar-tasks li {
+        font-size: 13px;
+    }
+
+    .techstar-skills span {
+        font-size: 11px;
+        padding: 7px 10px;
+    }
+
+    .techstar-btn {
+        width: 100%;
+        padding: 14px 10px;
+        font-size: 13px;
+    }
+}
